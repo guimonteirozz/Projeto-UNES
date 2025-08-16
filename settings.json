@@ -1,0 +1,13 @@
+{
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "files.autoSave": "onWindowChange",
+    "liveServer.settings.port": 5500,
+    "css.validate": true,
+    "html.format.wrapLineLength": 120,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.associations": {
+        "*.html": "html",
+        "*.css": "css"
+    }
+}

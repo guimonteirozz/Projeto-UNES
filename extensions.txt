@@ -1,0 +1,8 @@
+ritwickdey.liveserver
+esbenp.prettier-vscode
+formulahendry.auto-rename-tag
+ecmel.vscode-html-css
+zignd.html-css-class-completion
+christian-kohler.path-intellisense
+naumovs.color-highlight
+pranaygp.vscode-css-peek
